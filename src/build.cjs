@@ -1,0 +1,10 @@
+const fs=require('node:fs'),path=require('node:path')
+const root=path.resolve(__dirname,'..')
+const deps=path.join(root,'model/work/qa/node_modules')
+const esbuild=require(require.resolve('esbuild',{paths:[__dirname,deps]}))
+const file=n=>fs.readFileSync(path.join(root,n),'utf8')
+let js=esbuild.buildSync({entryPoints:[path.join(__dirname,'app.js')],nodePaths:[deps],bundle:true,write:false,format:'iife',minify:true,legalComments:'inline',target:'es2021'}).outputFiles[0].text
+const glb=fs.readFileSync(path.join(root,'model/Controller.glb')).toString('base64')
+const html=file('src/template.html').replace('/*STYLE*/',()=>file('src/style.css')).replace('/*APP*/',()=>js.replaceAll('</script','<\\/script')).replace('%GLB%',()=>glb).replace('%LICENSE%',()=>fs.readFileSync(path.join(path.dirname(require.resolve('three',{paths:[__dirname,deps]})),'../LICENSE'),'utf8'))
+fs.writeFileSync(path.join(root,'index.html'),html)
+console.log('index.html',Buffer.byteLength(html),'bytes')

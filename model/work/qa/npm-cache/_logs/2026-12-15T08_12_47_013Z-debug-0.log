@@ -1,0 +1,45 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.9.3
+2 info using node@v22.19.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:D:\HTMLPPT\Xbox\model\work\qa\.npmrc
+5 silly config load:file:C:\Users\kl200\.npmrc
+6 silly config load:file:D:\HTMLPPT\Xbox\model\work\qa\etc\npmrc
+7 verbose title npm install three@0.186.0 gltf-validator@2.0.0-dev.3.10
+8 verbose argv "install" "--prefix" "." "--cache" ".\\npm-cache" "--no-save" "--package-lock" "false" "--ignore-scripts" "--no-fund" "--no-audit" "--fetch-retries" "1" "--fetch-timeout" "15000" "three@0.186.0" "gltf-validator@2.0.0-dev.3.10"
+9 verbose logfile logs-max:10 dir:D:\HTMLPPT\Xbox\model\work\qa\npm-cache\_logs\2026-12-15T08_12_47_013Z-
+10 verbose logfile D:\HTMLPPT\Xbox\model\work\qa\npm-cache\_logs\2026-12-15T08_12_47_013Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 silly idealTree buildDeps
+14 silly fetch manifest three@0.186.0
+15 silly packumentCache full:https://registry.npmjs.org/three cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/three 846ms (cache miss)
+17 silly packumentCache full:https://registry.npmjs.org/three set size:undefined disposed:false
+18 silly fetch manifest gltf-validator@2.0.0-dev.3.10
+19 silly packumentCache full:https://registry.npmjs.org/gltf-validator cache-miss
+20 http fetch GET 200 https://registry.npmjs.org/npm 1040ms
+21 http fetch GET 200 https://registry.npmjs.org/gltf-validator 162ms (cache miss)
+22 silly packumentCache full:https://registry.npmjs.org/gltf-validator set size:undefined disposed:false
+23 silly placeDep ROOT gltf-validator@2.0.0-dev.3.10 OK for:  want: 2.0.0-dev.3.10
+24 silly placeDep ROOT three@0.186.0 OK for:  want: 0.186.0
+25 silly reify moves {}
+26 http cache three@https://registry.npmjs.org/three/-/three-0.186.0.tgz 0ms (cache hit)
+27 silly tarball no local data for three@https://registry.npmjs.org/three/-/three-0.186.0.tgz. Extracting by manifest.
+28 http cache gltf-validator@https://registry.npmjs.org/gltf-validator/-/gltf-validator-2.0.0-dev.3.10.tgz 0ms (cache hit)
+29 silly tarball no local data for gltf-validator@https://registry.npmjs.org/gltf-validator/-/gltf-validator-2.0.0-dev.3.10.tgz. Extracting by manifest.
+30 http fetch GET 200 https://registry.npmjs.org/gltf-validator/-/gltf-validator-2.0.0-dev.3.10.tgz 294ms (cache miss)
+31 http fetch GET 200 https://registry.npmjs.org/three/-/three-0.186.0.tgz 2582ms (cache miss)
+32 silly ADD node_modules/three
+33 silly ADD node_modules/gltf-validator
+34 verbose cwd D:\HTMLPPT\Xbox\model\work\qa
+35 verbose os Windows_NT 10.0.26200
+36 verbose node v22.19.0
+37 verbose npm  v10.9.3
+38 notice
+38 notice New major version of npm available! 10.9.3 -> 12.2.3
+38 notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+38 notice To update run: npm install -g npm@12.2.3
+38 notice  { force: true, [Symbol(proc-log.meta)]: true }
+39 verbose exit 0
+40 info ok

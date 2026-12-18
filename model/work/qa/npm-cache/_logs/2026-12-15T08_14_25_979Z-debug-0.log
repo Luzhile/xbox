@@ -1,0 +1,40 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.9.3
+2 info using node@v22.19.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:D:\HTMLPPT\Xbox\model\work\qa\.npmrc
+5 silly config load:file:C:\Users\kl200\.npmrc
+6 silly config load:file:D:\HTMLPPT\Xbox\model\work\qa\etc\npmrc
+7 verbose title npm install three@0.186.0 gltf-validator@2.0.0-dev.3.10 playwright-core@1.60.0
+8 verbose argv "install" "--prefix" "." "--cache" ".\\npm-cache" "--no-save" "--package-lock" "false" "--ignore-scripts" "--no-fund" "--no-audit" "--fetch-retries" "1" "--fetch-timeout" "12000" "three@0.186.0" "gltf-validator@2.0.0-dev.3.10" "playwright-core@1.60.0"
+9 verbose logfile logs-max:10 dir:D:\HTMLPPT\Xbox\model\work\qa\npm-cache\_logs\2026-12-15T08_14_25_979Z-
+10 verbose logfile D:\HTMLPPT\Xbox\model\work\qa\npm-cache\_logs\2026-12-15T08_14_25_979Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 silly idealTree buildDeps
+14 silly fetch manifest three@0.186.0
+15 silly packumentCache full:https://registry.npmjs.org/three cache-miss
+16 http cache https://registry.npmjs.org/three 24ms (cache hit)
+17 silly packumentCache full:https://registry.npmjs.org/three set size:946179 disposed:false
+18 silly fetch manifest gltf-validator@2.0.0-dev.3.10
+19 silly packumentCache full:https://registry.npmjs.org/gltf-validator cache-miss
+20 http cache https://registry.npmjs.org/gltf-validator 12ms (cache hit)
+21 silly packumentCache full:https://registry.npmjs.org/gltf-validator set size:68634 disposed:false
+22 silly fetch manifest playwright-core@1.60.0
+23 silly packumentCache full:https://registry.npmjs.org/playwright-core cache-miss
+24 http fetch GET 200 https://registry.npmjs.org/playwright-core 1703ms (cache miss)
+25 silly packumentCache full:https://registry.npmjs.org/playwright-core set size:undefined disposed:false
+26 silly placeDep ROOT gltf-validator@2.0.0-dev.3.10 REPLACE for:  want: 2.0.0-dev.3.10
+27 silly placeDep ROOT playwright-core@1.60.0 OK for:  want: 1.60.0
+28 silly placeDep ROOT three@0.186.0 REPLACE for:  want: 0.186.0
+29 silly reify moves {}
+30 http cache playwright-core@https://registry.npmjs.org/playwright-core/-/playwright-core-1.60.0.tgz 1ms (cache hit)
+31 silly tarball no local data for playwright-core@https://registry.npmjs.org/playwright-core/-/playwright-core-1.60.0.tgz. Extracting by manifest.
+32 http fetch GET 200 https://registry.npmjs.org/playwright-core/-/playwright-core-1.60.0.tgz 729ms (cache miss)
+33 silly ADD node_modules/playwright-core
+34 verbose cwd D:\HTMLPPT\Xbox\model\work\qa
+35 verbose os Windows_NT 10.0.26200
+36 verbose node v22.19.0
+37 verbose npm  v10.9.3
+38 verbose exit 0
+39 info ok
